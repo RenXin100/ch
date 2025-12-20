@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "chh-mod",
+  "version": "1.0.0",
+  "name": "CHH Titles + Online Time",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.renxin.ChhMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric": "*",
+    "minecraft": "~1.20.1"
+  },
+  "license": "MIT",
+  "description": "Titles via team prefix + Online time via team suffix (TAB & nameplate). Weekly/monthly rollups by calendar; AFK-safe."
+}
